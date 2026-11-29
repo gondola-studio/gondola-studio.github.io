@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ゴンドラスタジオが個人開発するiOS向けゲームアプリ（各種クレーンゲーム・シミュレーションゲーム）の紹介、配信ガイドライン、サポート窓口およびプライバシーポリシーの公式ページです。">
+  <title>ゴンドラスタジオ | 個人開発ゲームアプリ公式サイト</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/gondola-icon.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <img src="./assets/gondola-icon.svg" alt="" class="brand-icon" width="28" height="28" aria-hidden="true">
+        <span data-developer-name>ゴンドラスタジオ</span>
+      </a>
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#apps">アプリ一覧</a>
+        <a href="#guidelines">配信ガイドライン</a>
+        <a href="#support">サポート</a>
+        <a href="#privacy">プライバシーポリシー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- 1. Header / Hero セクション -->
+    <section id="hero" class="section hero" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <div class="media-frame app-icon-frame">
+          <img
+            class="media-img"
+            src="./assets/icon.png"
+            alt="ゴンドラスタジオ アイコン"
+            width="96"
+            height="96"
+            onload="this.parentElement.classList.add('is-loaded')"
+            onerror="this.hidden=true"
+          >
+          <div class="media-placeholder gondola-fallback" aria-hidden="true">
+            <svg class="gondola-svg" viewBox="0 0 64 64" width="96" height="96">
+              <defs>
+                <linearGradient id="gondola-hero-sky" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#38bdf8"></stop>
+                  <stop offset="55%" stop-color="#2563eb"></stop>
+                  <stop offset="100%" stop-color="#1e3a8a"></stop>
+                </linearGradient>
+              </defs>
+              <rect width="64" height="64" rx="16" fill="url(#gondola-hero-sky)"></rect>
+              <circle cx="48" cy="16" r="6" fill="#fef08a" opacity="0.95"></circle>
+              <path d="M25 36.5 C25.5 29 34.5 29 35.5 36.5 Z" fill="#e0f2fe"></path>
+              <line x1="39.5" y1="28.5" x2="50" y2="48" stroke="#fde68a" stroke-width="2.5" stroke-linecap="round"></line>
+              <ellipse cx="50.5" cy="48.5" rx="2" ry="3.8" transform="rotate(-27 50.5 48.5)" fill="#fde68a"></ellipse>
+              <path d="M12 31 C14 39.5 22 44 33 44 C44 44 50 38 53 29.5 C50.5 33.5 45 36.5 34 36.5 C23 36.5 16 34.5 12 31 Z" fill="#ffffff"></path>
+              <path d="M12.5 32 C11 26.5 11.5 22 14 20.2 C15.2 19.3 17 20 16.5 21.4 C15.8 23 14.5 23.8 14 25.8 H16.8 M14 28.4 H16.4" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M51.5 32 C52.8 29.5 53.6 27.2 52.6 25.6" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"></path>
+              <path d="M10 49.5 Q21 46.5 32 49.5 T54 49.5" fill="none" stroke="#bae6fd" stroke-width="2.3" stroke-linecap="round"></path>
+              <path d="M16 55 Q24 53 32 55 T48 55" fill="none" stroke="#bae6fd" stroke-width="1.9" stroke-linecap="round" opacity="0.85"></path>
+            </svg>
+          </div>
+        </div>
+
+        <div class="hero-badges">
+          <span class="badge badge-dev">開発中 / 近日公開予定</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title" data-developer-name>ゴンドラスタジオ</h1>
+        <p class="hero-subtitle">クレーンゲーム ＆ シミュレーションゲーム</p>
+        <p class="hero-copy">
+          リアルな物理演算で遊べる爽快クレーンゲームから、結露した窓を味わう癒やしの水滴シミュレーションまで。手触りにこだわったiOS向け2Dゲームを個人開発しています。
+        </p>
+
+        <div class="store-buttons">
+          <a
+            class="store-btn"
+            href="#store-coming-soon"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-store-link="appStore"
+          >
+            <svg class="store-btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"></path>
+            </svg>
+            <span class="store-btn-text">
+              <span class="store-btn-status" data-store-status>近日公開</span>
+              <span class="store-btn-name">App Store</span>
+            </span>
+          </a>
+        </div>
+
+        <p id="hero-notice" class="inline-notice" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+
+    <!-- 2. Apps Lineup セクション -->
+    <section id="apps" class="section" aria-labelledby="apps-title">
+      <div class="section-header">
+        <p class="section-eyebrow">LINEUP</p>
+        <h2 id="apps-title" class="section-title">開発中アプリ一覧</h2>
+        <p class="section-lead">
+          現在、各種クレーンゲームアプリおよびシミュレーションゲーム「しずく窓」を中心に鋭意開発中です。リリース時期が決まり次第、順次本ページにてお知らせいたします。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="アプリカテゴリ絞り込み">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">すべて (7)</button>
+        <button type="button" class="filter-btn" data-filter="crane" aria-pressed="false">クレーンゲーム (6)</button>
+        <button type="button" class="filter-btn" data-filter="simulation" aria-pressed="false">シミュレーションゲーム (1)</button>
+      </div>
+
+      <div class="apps-grid">
+        <!-- 1. RETRO CRANE 2D -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/retro_crane_2d/icon.png"
+                alt="RETRO CRANE 2D - 技巧派クレーンゲーム アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="24" y1="5" x2="24" y2="12"></line>
+                  <rect x="17" y="12" width="14" height="6" rx="2"></rect>
+                  <path d="M18 18 L11 28 L16 34"></path>
+                  <path d="M30 18 L37 28 L32 34"></path>
+                  <rect x="17" y="33" width="14" height="9" rx="2"></rect>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">RETRO CRANE 2D - 技巧派クレーンゲーム</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            リアルな2D物理演算で橋渡し・Dリング・直取りなど多彩な実機テクニックに挑める王道クレーンゲーム。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">2D物理演算</li>
+              <li class="tag">Dリング / 橋渡し</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 2. 三角くじクレーン -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/kuji_crane_2d/icon.png"
+                alt="RETRO CRANE 2D - 三角くじクレーン アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M24 9 L39 36 L9 36 Z"></path>
+                  <path d="M24 9 L24 36"></path>
+                  <circle cx="24" cy="25" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">RETRO CRANE 2D - 三角くじクレーン</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            半球カップで丸めた三角くじをすくい、2Dプッシャーで落として紙をめくる開封演出を楽しめるくじクレーン。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">三角くじ開封</li>
+              <li class="tag">2Dプッシャー</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 3. TAKOYAKI CRANE 2D -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/takoyaki_crane_2d/icon.png"
+                alt="TAKOYAKI CRANE 2D - たこ焼きピンポン落とし アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="24" cy="17" r="6"></circle>
+                  <path d="M9 31 H39"></path>
+                  <path d="M13 31 A5 5 0 0 0 21 31"></path>
+                  <path d="M20 31 A4 4 0 0 0 28 31"></path>
+                  <path d="M27 31 A5 5 0 0 0 35 31"></path>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">TAKOYAKI CRANE 2D - たこ焼きピンポン落とし</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            お椀アームでピンポン玉をすくい、たこ焼き器の当たり穴へ落とし込む一発逆転のピンポン落とし設定。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">ピンポン落とし</li>
+              <li class="tag">お椀アーム</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 4. HOOK CRANE 2D -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/hook_crane_2d/icon.png"
+                alt="HOOK CRANE 2D - フック設定 アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="24" y1="6" x2="24" y2="20" stroke-dasharray="3 3"></line>
+                  <path d="M24 20 V29 A6 6 0 1 1 14 27"></path>
+                  <rect x="20" y="34" width="14" height="7" rx="3.5"></rect>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">HOOK CRANE 2D - フック設定</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            チェーンで吊った物理フックを景品の掛け金具やDリングに引っ掛けて持ち上げる、繊細な駆け引きのフック設定。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">チェーン物理</li>
+              <li class="tag">フック掛け</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 5. STICK CRANE 2D -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/stick_crane_2d/icon.png"
+                alt="STICK CRANE 2D - 棒挿し・カギ穴設定 アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="24" y1="8" x2="24" y2="29"></line>
+                  <path d="M10 31 H19 V40 H29 V31 H38"></path>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">STICK CRANE 2D - 棒挿し・カギ穴設定</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            アーム下の細い棒を狙った隙間やカギ穴へピタリと挿し込む、タイミング勝負の棒挿しクレーン。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">棒挿しギミック</li>
+              <li class="tag">タイミング勝負</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 6. アームが強すぎる -->
+        <article class="app-card" data-category="crane">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/arm_too_strong/icon.png"
+                alt="アームが強すぎる - 怪力クレーンゲーム アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-crane" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 10 L12 24 L20 29"></path>
+                  <path d="M32 10 L36 24 L28 29"></path>
+                  <path d="M24 20 L21 27 L27 28 L23 36"></path>
+                  <circle cx="17" cy="38" r="3"></circle>
+                  <circle cx="31" cy="38" r="3"></circle>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-crane">クレーンゲーム</span>
+              </div>
+              <h3 class="app-card-title">アームが強すぎる - 怪力クレーンゲーム</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            油圧アームが強すぎて掴んだ景品を粉砕してしまう！？バラバラになったパーツを集めて合体させる爽快バカゲークレーン。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">破壊＆合体</li>
+              <li class="tag">完全無課金</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+
+        <!-- 7. しずく窓 -->
+        <article class="app-card" data-category="simulation">
+          <div class="app-card-top">
+            <div class="media-frame app-thumb-frame">
+              <img
+                class="media-img"
+                src="./assets/apps/shizuku_window/icon.png"
+                alt="しずく窓 アイコン"
+                width="60"
+                height="60"
+                loading="lazy"
+                onload="this.parentElement.classList.add('is-loaded')"
+                onerror="this.hidden=true"
+              >
+              <div class="media-placeholder theme-simulation" aria-hidden="true">
+                <svg class="placeholder-emblem" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="8" y="8" width="32" height="32" rx="6"></rect>
+                  <path d="M24 14 C24 14 31 22.5 31 28 A7 7 0 1 1 17 28 C17 22.5 24 14 24 14 Z" fill="rgba(14, 165, 233, 0.2)"></path>
+                  <circle cx="33" cy="17" r="2"></circle>
+                </svg>
+              </div>
+            </div>
+            <div>
+              <div class="app-card-meta">
+                <span class="badge badge-dev">開発中</span>
+                <span class="badge badge-simulation">シミュレーションゲーム</span>
+              </div>
+              <h3 class="app-card-title">しずく窓</h3>
+            </div>
+          </div>
+          <p class="app-card-desc">
+            結露した窓ガラスの上で1粒の水滴になり、周りの水滴と合体して大きく育つ「成長モード」とスクレーパーをかわして滑り落ちる「滑走モード」を楽しめる2D水滴シミュレーションゲーム。
+          </p>
+          <div class="app-card-footer">
+            <ul class="tag-list">
+              <li class="tag">成長＆滑走2モード</li>
+              <li class="tag">水滴物理</li>
+            </ul>
+            <span class="store-eta">App Store 近日公開予定</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. 動画配信・SNS投稿ガイドライン セクション -->
+    <section id="guidelines" class="section" aria-labelledby="guidelines-title">
+      <div class="section-header">
+        <p class="section-eyebrow">GUIDELINES</p>
+        <h2 id="guidelines-title" class="section-title">動画配信・SNS投稿ガイドライン</h2>
+        <p class="section-lead">当方が開発・公開するゲームアプリの実況配信・動画投稿・SNSシェアに関するガイドラインです。</p>
+      </div>
+
+      <div class="panel">
+        <div class="guidelines-highlight">
+          <span class="badge badge-allow">実況配信・動画投稿・SNSシェア OK（事前連絡不要）</span>
+        </div>
+
+        <div class="guideline-block">
+          <h3>許可される利用範囲</h3>
+          <ul class="clean-list">
+            <li>個人・法人を問わず、当方が開発・公開するゲームアプリのプレイ動画、ライブ配信、ショート動画、スクリーンショット、レビュー記事等を YouTube、X、TikTok、Twitch、Instagram、ブログ等の各プラットフォームへ投稿・配信することを事前の連絡なく許可します。</li>
+            <li>各プラットフォームが公式に提供する収益化機能（YouTubeパートナープログラムによる広告収益、スーパーチャット、メンバーシップ、投げ銭機能等）を利用した収益化も許可します（動画やゲーム素材自体の直接的な有料販売など、プラットフォーム標準の収益化機能を超える商用利用を除きます）。</li>
+          </ul>
+        </div>
+
+        <div class="guideline-block">
+          <h3>クレジット表記のお願い（任意）</h3>
+          <p>
+            概要欄や投稿文にゲームアプリ名やストアURL・本ページのURLを記載していただけると開発の励みになります（※必須条件ではありません）。
+          </p>
+        </div>
+
+        <div class="guideline-block">
+          <h3>禁止事項（利用条件）</h3>
+          <ol class="clean-list">
+            <li>法令または公序良俗に反する内容、特定の個人・団体への誹謗中傷、差別的・攻撃的な表現を伴う投稿や配信</li>
+            <li>ゲーム内の画像・音声・BGM・データ等の素材のみを抽出し、ゲームプレイを伴わずに再配布・二次利用する行為</li>
+            <li>チート・MOD・データ改ざん・リバースエンジニアリング等の不正行為、または不具合の悪用を助長・指南する内容</li>
+            <li>開発者公式・公認のチャンネルやアカウントであるかのように誤認させる表現（なりすまし等）</li>
+            <li>非公開テスト版など、別途公開制限や守秘義務が定められた情報の無断公開</li>
+            <li>その他、開発者が不適切と判断した場合の継続公開（開発者から削除・公開停止の要請があった場合は速やかに応じてください）</li>
+          </ol>
+        </div>
+
+        <div class="guideline-block">
+          <h3>免責事項</h3>
+          <div class="disclaimer-box">
+            <ul class="clean-list">
+              <li>動画配信・投稿・SNSシェア等に関連して生じたトラブルや損害（第三者との紛争、各プラットフォームの規約違反・収益化停止・アカウント制限等を含む）について、開発者は一切の責任を負いません。</li>
+              <li>動画や画像内に第三者が権利を有するコンテンツ（外部楽曲や広告表示内容等）が含まれる場合は、投稿者ご自身の責任において各権利者およびプラットフォームの規約を遵守してください。</li>
+              <li>開発中アプリの画面・仕様・ゲームバランス・リリース予定は予告なく変更、または開発中止となる場合があります。</li>
+              <li>本ガイドラインは予告なく改定される場合があり、常に本ページに掲載されている最新の内容が適用されます。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Support / Contact セクション（サポート窓口） -->
+    <section id="support" class="section" aria-labelledby="support-title">
+      <div class="section-header">
+        <p class="section-eyebrow">SUPPORT</p>
+        <h2 id="support-title" class="section-title">サポート窓口</h2>
+      </div>
+
+      <div class="panel support-card">
+        <p class="support-lead">不具合のご報告やご意見は以下のフォームよりお寄せください。</p>
+        <p class="support-note">
+          ※いただいたご意見・不具合報告には原則として個別返信を行っておりません。重大な不具合についてはアップデートにて順次対応いたします。
+        </p>
+        <p class="support-hint">
+          ※ご報告の際は「アプリ名」「ご利用の端末・OSバージョン」「発生した状況や手順」をお知らせいただくと原因調査に役立ちます。
+        </p>
+
+        <div class="support-cta-wrap">
+          <span id="form-status-badge" class="badge badge-muted">現在フォーム準備中</span>
+          <a
+            id="contact-form-btn"
+            class="btn btn-primary"
+            href="#support-preparing"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-contact-link
+          >
+            お問い合わせフォームを開く（Googleフォーム）
+          </a>
+        </div>
+
+        <p id="support-notice" class="inline-notice" role="status" aria-live="polite" hidden></p>
+      </div>
+    </section>
+
+    <!-- 5. Privacy Policy セクション（プライバシーポリシー） -->
+    <section id="privacy" class="section" aria-labelledby="privacy-title">
+      <div class="section-header">
+        <p class="section-eyebrow">PRIVACY POLICY</p>
+        <h2 id="privacy-title" class="section-title">プライバシーポリシー</h2>
+      </div>
+
+      <details id="privacy-details" class="policy-details" open>
+        <summary class="policy-summary">プライバシーポリシーを読む（アプリ・サポート共通）</summary>
+        <div class="policy-body">
+          <div class="policy-item">
+            <h3>1. 適用範囲</h3>
+            <p>
+              本プライバシーポリシーは、<span data-developer-name>ゴンドラスタジオ</span>（以下「当方」といいます）が提供するスマートフォン向けゲームアプリ（各種クレーンゲームアプリ、シミュレーションゲーム「しずく窓」その他当方が公開するアプリ）および本サポートページに適用されます。
+            </p>
+          </div>
+
+          <div class="policy-item">
+            <h3>2. 広告配信による情報の自動収集（Google AdMob等）</h3>
+            <p>
+              当方が提供するアプリでは、第三者配信の広告サービス（Google LLC が提供する Google AdMob 等）を利用する場合があります。広告の配信・表示最適化・不正行為の防止・利用状況や広告効果の測定を目的として、広告配信事業者が以下の端末情報等を自動的に収集することがあります。
+            </p>
+            <ul class="clean-list">
+              <li>広告識別子（iOS の IDFA 等の端末識別子）</li>
+              <li>IPアドレス、端末モデル、OSバージョン、言語設定、アプリの利用・広告表示およびタップに関する操作ログ</li>
+            </ul>
+            <p>
+              広告配信事業者が収集する情報の取り扱いおよび利用目的については、Google のプライバシーポリシーおよび広告に関する規約をご確認ください。
+            </p>
+            <ul class="clean-list">
+              <li>
+                <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>
+              </li>
+              <li>
+                <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 広告 – ポリシーと規約</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="policy-item">
+            <h3>3. クラッシュログ・診断情報の自動収集</h3>
+            <p>
+              アプリの品質向上、不具合の原因調査、安定性およびパフォーマンスの改善を目的として、アプリ配信プラットフォーム（App Store）や広告・解析SDKを通じ、クラッシュログ、エラー診断データ、起動・動作パフォーマンス情報、ご利用端末およびOSバージョン等の情報が自動的に収集される場合があります。これらの情報からユーザー個人を特定することはありません。
+            </p>
+          </div>
+
+          <div class="policy-item">
+            <h3>4. ゲームセーブデータの保存</h3>
+            <p>
+              ゲームの進行状況、スコア、コレクション、各種設定等のセーブデータは、原則としてユーザーの端末内（ローカルストレージ）に保存され、当方が独自に管理する外部サーバーへ送信・保存することはありません。
+            </p>
+          </div>
+
+          <div class="policy-item">
+            <h3>5. お問い合わせ時にご提供いただく情報</h3>
+            <p>
+              サポート窓口（Googleフォーム）から不具合報告やご意見をお送りいただく際にご入力いただいた内容（アプリ名、端末・OS情報、お問い合わせ内容等）は、不具合の調査、品質改善およびサポート対応の目的にのみ利用いたします。なお、いただいた内容の整理・分類のために外部AIサービス（Google Gemini等）を利用する場合があります。原則として氏名・住所・電話番号・メールアドレス等の個人を特定できる情報のご入力はお控えください。
+            </p>
+          </div>
+
+          <div class="policy-item">
+            <h3>6. 広告のパーソナライズ設定・オプトアウト</h3>
+            <p>
+              ユーザーは、ご利用端末のOS設定（iOS の「Appからのトラッキング要求を許可」設定等）を変更することで、広告識別子を利用したパーソナライズ広告を制限または無効化することができます。
+            </p>
+          </div>
+
+          <div class="policy-item">
+            <h3>7. 第三者提供・未成年者の利用・ポリシーの変更・お問い合わせ</h3>
+            <ul class="clean-list">
+              <li>当方は、法令に基づく場合や本ポリシーに定める広告・診断連携を除き、取得した情報をユーザーの同意なく第三者へ提供いたしません。</li>
+              <li>未成年の方が当方のアプリおよびお問い合わせフォームをご利用になる場合は、保護者の方の同意を得たうえでご利用ください。</li>
+              <li>本プライバシーポリシーの内容は、法令の改正やサービス内容の変更等に応じて予告なく改定されることがあります。改定後のポリシーは、本ページに掲載された時点から効力を生じるものとします。</li>
+              <li>本ポリシーに関するご質問は、上記の<a href="#support">サポート窓口</a>よりお問い合わせください。</li>
+            </ul>
+          </div>
+
+          <p class="policy-meta">
+            制定日：2026年11月25日 ／ 最終改定日：2026年11月28日 ／ 運営：<span data-developer-name>ゴンドラスタジオ</span>
+          </p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- 6. Footer セクション -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#top">トップ</a>
+        <a href="#apps">アプリ一覧</a>
+        <a href="#guidelines">配信ガイドライン</a>
+        <a href="#support">サポート</a>
+        <a href="#privacy">プライバシーポリシー</a>
+      </div>
+      <p class="copyright">&copy; 2026 <span data-developer-name>ゴンドラスタジオ</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ▼ 公開前の設定箇所（ここを書き換えるだけでページ全体に反映されます）
+      const SITE_CONFIG = {
+        developerName: "ゴンドラスタジオ",
+        googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfcYFizDlpPaOnMUlC2Exgc-L96Fm2WqCG_h6QqwSWYAHWYvw/viewform", // 例: "https://docs.google.com/forms/d/e/XXXX/viewform"
+        storeUrls: {
+          appStore: ""     // 例: "https://apps.apple.com/jp/developer/..."
+        }
+      };
+
+      const isHttpUrl = function (value) {
+        return typeof value === "string" && /^https?:\/\/\S+/i.test(value.trim());
+      };
+
+      const showNotice = function (elementId, message) {
+        const el = document.getElementById(elementId);
+        if (!el) return;
+        el.textContent = message;
+        el.hidden = false;
+      };
+
+      // 開発者名の反映
+      const devName = SITE_CONFIG.developerName.trim();
+      if (devName) {
+        document.querySelectorAll("[data-developer-name]").forEach(function (el) {
+          el.textContent = devName;
+        });
+        document.title = devName + " | 個人開発ゲームアプリ公式サイト";
+      }
+
+      // Googleフォームリンク制御
+      const contactBtn = document.getElementById("contact-form-btn");
+      const formBadge = document.getElementById("form-status-badge");
+      if (contactBtn) {
+        if (isHttpUrl(SITE_CONFIG.googleFormUrl)) {
+          contactBtn.href = SITE_CONFIG.googleFormUrl.trim();
+          if (formBadge) formBadge.hidden = true;
+        } else {
+          contactBtn.addEventListener("click", function (event) {
+            event.preventDefault();
+            showNotice(
+              "support-notice",
+              "お問い合わせ用のGoogleフォームは現在準備中です。公開までしばらくお待ちください。"
+            );
+          });
+        }
+      }
+
+      // ストアリンク制御
+      document.querySelectorAll("[data-store-link]").forEach(function (link) {
+        const key = link.getAttribute("data-store-link");
+        const url = SITE_CONFIG.storeUrls[key];
+        const statusEl = link.querySelector("[data-store-status]");
+        if (isHttpUrl(url)) {
+          link.href = url.trim();
+          if (statusEl) statusEl.textContent = "ストアで見る";
+        } else {
+          link.addEventListener("click", function (event) {
+            event.preventDefault();
+            showNotice(
+              "hero-notice",
+              "App Store 版は現在開発中です。公開までもうしばらくお待ちください。"
+            );
+          });
+        }
+      });
+
+      // 画像読み込み状態の確実化（キャッシュ済み/エラー済み対策）
+      const sweepMedia = function () {
+        document.querySelectorAll(".media-img").forEach(function (img) {
+          if (!img.complete) return;
+          if (img.naturalWidth > 0) {
+            if (img.parentElement) img.parentElement.classList.add("is-loaded");
+          } else {
+            img.hidden = true;
+          }
+        });
+      };
+
+      // 開発中アプリ一覧のカテゴリフィルター
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const appCards = document.querySelectorAll(".app-card[data-category]");
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const target = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (other) {
+            const active = other === btn;
+            other.classList.toggle("is-active", active);
+            other.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+          appCards.forEach(function (card) {
+            card.hidden = target !== "all" && card.getAttribute("data-category") !== target;
+          });
+        });
+      });
+
+      // #privacy ハッシュアクセス時の自動展開
+      const ensurePrivacyOpen = function () {
+        if (window.location.hash === "#privacy") {
+          const details = document.getElementById("privacy-details");
+          if (details) details.open = true;
+        }
+      };
+
+      document.addEventListener("DOMContentLoaded", function () {
+        sweepMedia();
+        ensurePrivacyOpen();
+      });
+      window.addEventListener("hashchange", ensurePrivacyOpen);
+    })();
+  </script>
+</body>
+</html>
