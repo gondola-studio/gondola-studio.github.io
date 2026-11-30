@@ -10,8 +10,13 @@ homepage/
 ├── style.css                            # スタイルシート（CSS変数・スマホファースト完全レスポンシブ）
 ├── .nojekyll                            # GitHub Pages での Jekyll 無効化
 ├── README.md                            # 本ドキュメント
-├── assets/                              # アイコン画像配置用フォルダ
+├── apps/                                # アプリ別紹介ページ
+│   └── kuji_crane_2d/
+│       └── index.html                   # 「RETRO CRANE 2D - 三角くじクレーン」紹介ページ
+├── assets/                              # アイコン・スクリーンショット画像配置用フォルダ
 │   ├── gondola-icon.svg                 # ゴンドラモチーフのスタジオアイコン（ファビコン兼デフォルトアイコン）
+│   ├── apps/
+│   │   └── kuji_crane_2d/               # 三角くじクレーン用アイコン・画面キャプチャ群
 │   └── .gitkeep
 └── gas/                                 # Google Apps Script 用セットアップコード（APIキー等は含みません）
     ├── 1_create_form_and_sheet.gs       # Googleフォーム＆連携スプレッドシート一括自動作成スクリプト
@@ -31,7 +36,7 @@ homepage/
 3. **アイコン画像の差し替え（任意）**
    - スタジオアイコンは初期状態でゴンドラSVGアイコン（`gondola-icon.svg` 相当）を表示します。PNG画像へ差し替える場合は `./assets/icon.png` を配置してください。
    - 各アプリの個別アイコンを差し替える場合は `./assets/apps/<app_id>/icon.png` を配置してください（未配置時は自動でカスタムSVGアイコンを表示します）。
-     - `<app_id>`: `retro_crane_2d`, `kuji_crane_2d`, `takoyaki_crane_2d`, `hook_crane_2d`, `stick_crane_2d`, `arm_too_strong`, `shizuku_window`
+     - `<app_id>`: `retro_crane_2d`, `kuji_crane_2d`, `takoyaki_crane_2d`, `hook_crane_2d`, `stick_crane_2d`, `shizuku_window`（タイトル：「結露」）
 4. **動画配信・SNS投稿ガイドラインの確認**
    - 収益化許可の範囲や免責事項が意図通りかご確認ください。
 
