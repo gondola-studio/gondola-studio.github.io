@@ -31,7 +31,7 @@
       <nav class="breadcrumb" aria-label="パンくずリスト">
         <a href="../../index.html">トップページ</a>
         <span aria-hidden="true">/</span>
-        <a href="../../index.html#apps">開発中アプリ一覧</a>
+        <a href="../../index.html#apps">アプリ一覧</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">三角くじクレーン</span>
       </nav>
@@ -54,9 +54,9 @@
               </div>
               <div>
                 <div class="app-hero-badges">
-                  <span class="badge badge-dev">開発中 / 近日公開予定</span>
+                  <span class="badge badge-released">配信中</span>
                   <span class="badge badge-crane">クレーンゲーム</span>
-                  <span class="badge badge-muted">iOS対応予定</span>
+                  <span class="badge badge-muted">iOS対応</span>
                 </div>
                 <h1 id="app-title" class="app-hero-title">RETRO CRANE 2D - 三角くじクレーン</h1>
                 <p class="app-hero-sub">すくって！おとして！めくって当てる！レトロ筐体くじクレーン</p>
@@ -70,20 +70,20 @@
             <div class="app-hero-cta">
               <a
                 class="store-btn"
-                href="#store-coming-soon"
-                data-store-btn
+                href="https://apps.apple.com/jp/app/retro-crane-2d-%E4%B8%89%E8%A7%92%E3%81%8F%E3%81%98%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3/id6842922246"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <svg class="store-btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"></path>
                 </svg>
                 <span class="store-btn-text">
-                  <span class="store-btn-status">近日公開</span>
+                  <span class="store-btn-status">ダウンロード</span>
                   <span class="store-btn-name">App Store</span>
                 </span>
               </a>
               <a class="btn btn-secondary" href="../../index.html#support">ご意見・不具合報告</a>
             </div>
-            <p id="kuji-store-notice" class="inline-notice" role="status" aria-live="polite" hidden></p>
           </div>
 
           <div class="app-hero-preview">
@@ -346,7 +346,7 @@
           </tr>
           <tr>
             <th scope="row">配信プラットフォーム</th>
-            <td>iOS（App Store 近日公開予定）</td>
+            <td>iOS（<a href="https://apps.apple.com/jp/app/retro-crane-2d-%E4%B8%89%E8%A7%92%E3%81%8F%E3%81%98%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3/id6842922246" target="_blank" rel="noopener noreferrer">App Store で配信中</a>）</td>
           </tr>
           <tr>
             <th scope="row">価格形態</th>
@@ -385,17 +385,6 @@
   <script>
     (function () {
       'use strict';
-
-      // ストアボタン（公開前は準備中メッセージを表示）
-      const storeBtn = document.querySelector("[data-store-btn]");
-      const storeNotice = document.getElementById("kuji-store-notice");
-      if (storeBtn && storeNotice) {
-        storeBtn.addEventListener("click", function (event) {
-          event.preventDefault();
-          storeNotice.textContent = "App Store 版は現在開発中です。公開までもうしばらくお待ちください。";
-          storeNotice.hidden = false;
-        });
-      }
 
       // スクリーンショットライトボックス
       const lightbox = document.getElementById("shot-lightbox");

@@ -242,6 +242,20 @@ main {
   background: var(--color-dev);
 }
 
+.badge-released {
+  background: var(--bg-allow-soft);
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.badge-released::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-allow);
+}
+
 .badge-crane {
   background: var(--bg-crane-soft);
   color: #be185d;
@@ -902,6 +916,28 @@ main {
 .card-detail-link:hover {
   background: #fce7f3;
   border-color: #f472b6;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.card-store-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  background: var(--bg-dark);
+  border: 1px solid #1e293b;
+  color: var(--text-inverse);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.card-store-link:hover {
+  background: #1e293b;
+  color: var(--text-inverse);
   text-decoration: none;
   transform: translateY(-1px);
 }

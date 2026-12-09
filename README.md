@@ -53,10 +53,10 @@ homepage/
 
 ## App Store Connect へのURL登録ガイド
 
-公開後のURLを `https://<username>.github.io/<repo>/` とした場合、App Store Connect には以下を設定します。
+リポジトリ `gondola-studio.github.io` で GitHub Pages を公開すると、公開後の URL は `https://gondola-studio.github.io/` になります（※リポジトリが Private / Pages 未有効化の間はまだつながりません）。公開後に App Store Connect へ以下を設定します。
 
 - **サポート URL（Support URL）**:
-  - `https://<username>.github.io/<repo>/#support`（または `https://<username>.github.io/<repo>/`）
+  - `https://gondola-studio.github.io/#support`（または `https://gondola-studio.github.io/`）
 - **プライバシーポリシー URL（Privacy Policy URL）**:
-  - `https://<username>.github.io/<repo>/#privacy`
+  - `https://gondola-studio.github.io/#privacy`
   - `#privacy` で開いた場合も本文が自動で展開された状態になるため、審査担当者およびユーザーが直接閲覧できます。
